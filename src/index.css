@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer utilities {
+  /* Sleek Interface glowing effects */
+  .shadow-sleek-glow {
+    box-shadow: 0 0 50px rgba(220, 38, 38, 0.3);
+  }
+  .shadow-crimson-glowing {
+    box-shadow: 0 0 15px rgba(239, 68, 68, 0.15), 0 0 4px rgba(239, 68, 68, 0.3);
+  }
+  .shadow-crimson-glowing-lg {
+    box-shadow: 0 0 30px rgba(239, 68, 68, 0.25), 0 0 8px rgba(239, 68, 68, 0.4);
+  }
+}
+
+body {
+  margin: 0;
+  height: 100%;
+  background: radial-gradient(circle at 50% 50%, #7f1d1d 0%, #450a0a 100%);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Visual Background Dot Matrix */
+.grid-dots {
+  background-image: radial-gradient(#ffffff 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Subtle scanlines for retro-futuro tactile grid feel */
+.scanline {
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0),
+    rgba(255, 255, 255, 0) 50%,
+    rgba(0, 0, 0, 0.15) 50%,
+    rgba(0, 0, 0, 0.15)
+  );
+  background-size: 100% 4px;
+}
+

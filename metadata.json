@@ -1,0 +1,6 @@
+{
+  "name": "Reserved Subdomain",
+  "description": "A red-themed landing page indicating that the subdomain and API for pinv.dev are offline, with animations and interaction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
